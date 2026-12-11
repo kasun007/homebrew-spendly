@@ -3,7 +3,9 @@
 [Spendly](https://github.com/kasun007/Spendly) is a private, offline-first expense tracker for macOS.
 
 ```sh
-brew install --cask kasun007/spendly/spendly
+brew tap kasun007/spendly
+brew trust kasun007/spendly
+brew install --cask spendly
 ```
 
 Update with `brew upgrade --cask spendly`. Remove with `brew uninstall --cask spendly`
